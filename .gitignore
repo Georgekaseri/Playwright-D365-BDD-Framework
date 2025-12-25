@@ -5,4 +5,4 @@ test-results/
 auth/
 .env
 .DS_Store
-.qodo/
+.qodo/auth/auth.json
