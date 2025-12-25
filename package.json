@@ -1,0 +1,20 @@
+{
+  "name": "playwright-d365-bdd-framework",
+  "version": "1.1.0",
+  "description": "Playwright (JavaScript) + Cucumber (BDD) + POM framework tailored for Dynamics 365 model-driven apps (Customer Service).",
+  "type": "commonjs",
+  "scripts": {
+    "pw:install": "playwright install",
+    "auth:save": "node scripts/save-auth.js",
+    "test:bdd": "cucumber-js --config cucumber.js",
+    "test:bdd:smoke": "cucumber-js --config cucumber.js --tags \"@smoke\"",
+    "test:bdd:regression": "cucumber-js --config cucumber.js --tags \"@regression\""
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@playwright/test": "^1.55.0",
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.55.0"
+  }
+}
